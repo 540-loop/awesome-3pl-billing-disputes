@@ -1,0 +1,3 @@
+dispute_id,provider,invoice_number,invoice_date,dispute_deadline,disputed_line_id,fee_category,disputed_amount,currency,status,credit_promised_amount,credit_promised_date,credited_on_invoice_number,evidence_link,notes
+DSP-2026-001,ShipBob,SB-104892,2026-10-31,2027-01-29,L-00412,Duplicate Pick & Pack,184.50,USD,Credit Promised,184.50,2026-11-08,,https://mail.example.com/thread/123,Check Nov invoice to verify credit memo lands
+DSP-2026-002,Stord,ST-88310,2026-11-15,2026-11-30,L-01105,Wrong DIM Divisor,640.00,USD,Submitted,,,,https://tickets.example.com/456,Must resolve before due date per Sec 4.7

@@ -1,0 +1,6 @@
+invoice_number,line_id,order_id,fee_name,quantity,unit_rate,billed_amount
+INV-2026-11,L-001,ORD-1001,Pick and Pack,1,2.25,2.25
+INV-2026-11,L-002,ORD-1001,Pick and Pack,1,2.25,2.25
+INV-2026-11,L-003,ORD-1002,Additional Unit Pick,1200,0.85,1200.00
+INV-2026-11,L-004,ORD-1003,Custom Packaging,2,1.50,3.00
+INV-2026-11,L-005,,Monthly Storage (Pallet),42,18.00,810.00
