@@ -14,6 +14,7 @@ A curated, vendor-neutral reference for ecommerce finance, operations, and suppl
 - [Curated Deep-Dive Guides](#curated-deep-dive-guides)
 - [7 Real-World Billing Failure Patterns](#7-real-world-billing-failure-patterns)
 - [3PL Invoice Audit Software & Calculators](#3pl-invoice-audit-software--calculators)
+- [Public MCP Server (AI Assistants)](#public-mcp-server-ai-assistants)
 - [Contributing](#contributing)
 
 ---
@@ -133,6 +134,34 @@ Fact-checked summary of published pricing and workflows (see [full side-by-side 
 | **billsharp** | Custom project fee (2x ROI guarantee) | Custom | Discovery call + NDA (3–6 mo projects) | Teams preferring a done-for-you consulting engagement (~17 days) |
 
 *(Parcel-only contingency tools such as LateShipment or Refund Retriever focus on UPS/FedEx late-delivery refunds for 25%–50% of recovered claims and do not audit warehouse pick/pack, storage, URO, or minimum spend fees — see [3PL audit vs. parcel audit](https://vectornest.space/en/guides/3pl-audit-vs-parcel-audit).)*
+
+---
+
+## Public MCP Server (AI Assistants)
+
+Connect Claude Desktop, Cursor, Windsurf, or any Model Context Protocol (MCP) client directly to the live read-only 3PL billing dataset and deterministic calculators—no API key or login required.
+
+- **Official MCP Registry:** `space.vectornest/feeproof`
+- **Streamable HTTP Endpoint:** `https://vectornest.space/api/mcp`
+- **Documentation & Copyable Snippets:** [vectornest.space/en/mcp](https://vectornest.space/en/mcp)
+
+```json
+{
+  "mcpServers": {
+    "feeproof": {
+      "url": "https://vectornest.space/api/mcp"
+    }
+  }
+}
+```
+
+Available unauthenticated tools:
+- `list_3pl_providers` — Search all 18 3PL dispute clocks and billing summaries (`en` / `zh`).
+- `get_3pl_provider_guide` — Fetch full published rate tables, checks, and fee playbook links for a provider.
+- `search_3pl_fee_playbooks` — Query 18 x 10 accessorial fee audit formulas, contract defenses, and evidence checklists.
+- `compare_3pl_providers` — Compare 12 curated 3PL pairs side by side across cadence, minimums, storage, and clocks.
+- `calculate_dim_weight` — Compute dimensional and rounded billable weight using carrier or contract divisors.
+- `quick_check_3pl_invoice` — Run deterministic invoice checks (`R1`, `R3`, `MATH`, `R13`) on known CSV/PDF layouts without storing files.
 
 ---
 
